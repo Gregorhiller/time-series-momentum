@@ -23,7 +23,7 @@ Quelle sind die frei verfügbaren Futures-Daten aus [pysystemtrade](https://gith
 | Rohstoffe | Gold, Silber, Kupfer, WTI-Rohöl, Erdgas, Mais, Weizen, Sojabohnen |
 | Währungen | EUR, JPY, GBP, AUD |
 
-Die Historie ist je Markt unterschiedlich lang (z. B. Gold ab 1975, S&P 500 ab 1982, Nasdaq ab 1999). Alle Renditen sind Überrenditen über den Geldmarktzins, da Futures-Preise keinen Zins enthalten.
+Die Historie ist je Markt unterschiedlich lang. Alle Renditen sind Überrenditen über den Geldmarktzins.
 
 ## Methodik
 
@@ -48,9 +48,7 @@ Die Volatilität liegt bei rund 21 % p. a. Die absolute Rendite hängt an der ho
 
 ### Transaktionskosten
 
-Bei 2 bp kosten Umschichtungen 0,19 % und das Rollen 0,72 % pro Jahr. Rund 80 % der Kosten entstehen also beim Rollen, nicht beim Handeln des Signals. Weil die Strategie nur monatlich handelt, ist sie robust gegenüber Kosten: In einem Test mit 5 Märkten wäre der Ertrag erst bei etwa 45 bp je Trade aufgezehrt.
-
-### Nach der Veröffentlichung
+Bei 2 bp kosten Umschichtungen 0,19 % und das Rollen 0,72 % pro Jahr. Rund 80 % der Kosten entstehen also beim Rollen, nicht beim Handeln des Signals. Weil die Strategie nur monatlich handelt, ist sie robust gegenüber Kosten.
 
 ![Rollierende 3-Jahres-Sharpe](plots/rolling_sharpe.png)
 
@@ -60,7 +58,7 @@ Die rollierende 3-Jahres-Sharpe lag vor 2012 meist zwischen 0,5 und 2,0. Danach 
 
 ## Grenzen
 
-- **Korrelierte Märkte:** Märkte einer Anlageklasse laufen oft gemeinsam (2023/24 waren z. B. alle vier Anleihemärkte short). Die 19 Märkte entsprechen daher deutlich weniger unabhängigen Wetten, was die Volatilität hoch hält. Das Paper nutzt 58 Märkte.
+- **Korrelierte Märkte:** Märkte einer Anlageklasse laufen oft gemeinsam (2023/24 waren z. B. alle vier Anleihemärkte short). Die 19 Märkte korrelieren, was die Volatilität hoch hält. Das Paper nutzt 58 Märkte.
 - **Frühe Jahre:** Bis 1982 enthält das Portfolio nur wenige Märkte, die Ergebnisse dieser Phase sind entsprechend schwankend.
 - **Vereinfachte Rollkosten:** In der Praxis wird über Calendar Spreads gerollt, was günstiger ist als zwei Einzeltrades. Die Kosten sind daher eher überschätzt.
 - **Nicht berücksichtigt:** Verwaltungsgebühren, Slippage bei großen Orders, Zinsen auf Margin.
