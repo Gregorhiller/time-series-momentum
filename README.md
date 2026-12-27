@@ -50,6 +50,8 @@ Die Volatilität liegt bei rund 21 % p. a. Die absolute Rendite hängt an der ho
 
 Bei 2 bp kosten Umschichtungen 0,19 % und das Rollen 0,72 % pro Jahr. Rund 80 % der Kosten entstehen also beim Rollen, nicht beim Handeln des Signals. Weil die Strategie nur monatlich handelt, ist sie robust gegenüber Kosten.
 
+### Nach der Veröffentlichung
+
 ![Rollierende 3-Jahres-Sharpe](plots/rolling_sharpe.png)
 
 Die rollierende 3-Jahres-Sharpe lag vor 2012 meist zwischen 0,5 und 2,0. Danach folgte eine lange Schwächephase mit einem Tief um 2019, bevor die starken Trends im Inflationsjahr 2022 die Strategie wieder deutlich ins Plus brachten.
